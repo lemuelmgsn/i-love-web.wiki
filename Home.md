@@ -8,3 +8,4 @@ _Formuleer 2 of 3 leervragen als uitgangspunt voor deze sprint._
 * Wat is Svelte?
 * Hoe kan ik mijn tijd beter indelen?
 * Hoe kan ik op de nieuwe manier bewijslast inleveren?
+
