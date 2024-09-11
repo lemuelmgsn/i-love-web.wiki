@@ -1,6 +1,6 @@
 Welcome to the i-love-web wiki!
 
-# Leervragen
+# Leervragen/ Learning journal
 
 _Formuleer 2 of 3 leervragen als uitgangspunt voor deze sprint._
 
@@ -9,3 +9,20 @@ _Formuleer 2 of 3 leervragen als uitgangspunt voor deze sprint._
 * Hoe kan ik mijn tijd beter indelen?
 * Hoe kan ik op de nieuwe manier bewijslast inleveren?
 
+***
+
+
+### 11-9-2024
+
+* Hoe haal ik in Svelte data op van Directus
+* Hoe kan ik client side JS gebruiken/inladen in Svelte.
+* Hoe gebruik ik ingebouwde transition, animation en motion modules.
+* Hoe pas ik onMount toe in svelte om client side js te kunnen gebruiken.
+
+
+// onMount() -- zorgt ervoor dat je soort client side dingen kan doen
+
+// pas als een svelte component in de document gerenderd is kan je de DOM manipuleren. 
+// hiervoor gebruik je de onmount callback function. dit is handig zijn als je bijvoorbeeld met cleint side js in een canvas element wil tekenen.
+
+// svelte heeft ingebouwde trnasition aimation tween en motion modules hiermee kan je makkelijk op css transitions en animations gebaseerde animaties aan elementen in een svelte component toevoegen.
