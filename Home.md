@@ -16,9 +16,16 @@ _Formuleer 2 of 3 leervragen als uitgangspunt voor deze sprint._
 
 * Hoe haal ik in Svelte data op van Directus
 * Hoe kan ik client side JS gebruiken/inladen in Svelte.
-* Hoe gebruik ik ingebouwde transition, animation en motion modules.
+* Hoe gebruik ik ingebouwde transition, animation en motion modules van Svelte. 
+
+bron: https://svelte.dev/docs/svelte-transition
+
 * Hoe pas ik onMount toe in svelte om client side js te kunnen gebruiken.
 
+bron: https://svelte.dev/docs/svelte#onmount
+
+
+***
 
 // onMount() -- zorgt ervoor dat je soort client side dingen kan doen
 
