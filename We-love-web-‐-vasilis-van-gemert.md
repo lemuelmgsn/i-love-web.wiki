@@ -10,3 +10,7 @@ Verschillende soorten klokken gemaakt:
 *  computer klok
 *  klok met 10 uur 100 minuten en 100 seconden.
 *  kleur veranderende klok
+
+Toegankelijkheid:
+
+Nieuw hva gebouw is alleen theoretisch toegankelijk.
