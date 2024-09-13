@@ -7,3 +7,4 @@ Verschillende soorten klokken gemaakt:
 *  animatie klok
 *  computer klok
 *  klok met 10 uur 100 minuten en 100 seconden.
+*  kleur veranderende klok
