@@ -2,6 +2,8 @@ lovenonsense.com
 
 vasilis.nl - soort projecten website
 
+allemaal gekke/leuke/unieke websites gemaakt voor de lol. En omdat het niet "saai" is.
+
 Verschillende soorten klokken gemaakt: 
 *  griekse tijd(klok met random tijd)
 *  animatie klok
