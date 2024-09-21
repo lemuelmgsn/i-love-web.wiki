@@ -1,3 +1,7 @@
+# [Guide to Svelte/Sveltekit](https://learn.svelte.dev/tutorial/welcome-to-svelte)
+
+***
+
 ## Nested Components
 
 Om dingen te importeren van een andere folder kan je de volgende code gebruiken. In dit geval is er een mapje die Nested.svelte heet. [bron](https://learn.svelte.dev/tutorial/nested-components)
