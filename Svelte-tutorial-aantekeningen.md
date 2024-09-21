@@ -1,0 +1,13 @@
+Om dingen te importeren van een andere folder kan je de volgende code gebruiken. In dit geval is er een mapje die Nested.svelte heet. [bron](https://learn.svelte.dev/tutorial/nested-components)
+
+```
+<script>
+	import Nested from './Nested.svelte'
+</script>
+
+<p>This is a paragraph.</p>
+<Nested/>
+
+```
+
+![image](https://github.com/user-attachments/assets/01b7045c-6971-4bbb-b964-384ff81935d4)
