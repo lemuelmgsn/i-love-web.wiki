@@ -38,16 +38,21 @@ Afhankelijk van de grootte van het bedrijf kan het gaan om een doelstelling van 
 
 _Door dit helder te omschrijven, kun je meedenken of deze doelstelling voldoende aansluit bij de opdrachtomschrijving en het achterliggende probleem en vice versa._
 
+Het onderzoeken van taalontwikkeling van kinderen.
+
 #### 6. Oplevering
 
 Beschrijf zo concreet mogelijk wat je oplevert. 
 
-- Beschrijf exact wat er wordt opgeleverd (product/dienst)
-- Welke tone of voice hanteer je? Moet het voldoen aan een huisstijl?
-- Wat is de content? Zijn er al teksten, visuals, foto's of andere assets die gebruikt kunnen worden?
-- …
+Een website/app voor ouders en kinderen waar kinderen hun moedertaal kunnen ontwikkelen. Hierbij moet de gebruiker een playlist kunnen aanmaken en markeren als favoriet. Ook moet de gebruiker story's kunnen toevoegen in een playlist.
 
-_Hiermee toon je aan dat je de aanvraag goed hebt begrepen. Bij een positieve terugkoppeling van de opdrachtgever heb je direct zwart-op-wit een goedkeuring._
+- Welke tone of voice hanteer je? Moet het voldoen aan een huisstijl?
+
+Voldoen aan de huisstijl. Hou de website simpel, dit omdat ouders dan niet door de hele app hoeven te klikken en makkelijk binnen 1,2 een playlist kan selecteren en afspelen.
+
+- Wat is de content? Zijn er al teksten, visuals, foto's of andere assets die gebruikt kunnen worden?
+Er is nog geen content die we kunnen gebruiken
+
 
 #### 7. Randvoorwaarden
 
@@ -64,16 +69,30 @@ _Hiermee toon je aan dat je de aanvraag goed hebt begrepen. Bij een positieve te
 #### 8. Gebruikers van het eindresultaat
 
 Voor wie is de website bedoeld? 
+Voor ouders en kinderen
 
 - Wie is je doelgroep?
+Ouders en kinderen
+
 - Wat willen zij bereiken?
+
+Zij willen weten of technologie goed kan helpen met de taalontwikkeling van kinderen.
+
 - Waarom tonen zij bepaald gedrag?
+
 - Waarop baseren zij hun keuzes?
+
+onderzoek van de universiteit van leiden
+
 - Hoe denken zij over het gebruik van het product of dienst?
-- …
+
 
 #### 9. Relatie met andere projecten
 
 Is het onderdeel van een groter system of website? Is er een koppeling naar een ander system? Is het onderdeel van een grote campagne?
 
 _Elk project, elke aanvraag staat in relatie tot een ander onderwerp of project._
+
+***
+
+
