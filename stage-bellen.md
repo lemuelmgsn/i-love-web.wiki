@@ -9,6 +9,16 @@ Vertel over Jezelf
 > - En ik heb hoog niveau basketbal gespeeld
 > - Ik studeer frontend design en development bij de hogeschool van amsterdam
 
+Waarom zouden wij jou aannemen?
+> - Ik ben super gemotiveerd
+> - Ik kan goed samenwerken in teams
+> - Ik heb een oog voor detail - 
+> - ik heb een probleemoplossend vermogen
+> - 
+
+bedrijf glaze
+> - 
+
 Wat verwacht je van ons?
 
 > - veel kennis
