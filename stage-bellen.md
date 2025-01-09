@@ -1,6 +1,7 @@
 Hallo goedenmiddag met Lemuel Magsino, 
 > hallo ... van myparcel
-Hoi goedenmiddag met lemuel magsino, ik ben een hbo student en ik had dinsdag gebeld naar myparcel voor een stageplek als frontend developer en die bleek vanaf maart/april pas beschikbaar te zijn, is dat nogsteeds zo?
+
+ # Hoi goedenmiddag met lemuel magsino, ik ben een hbo student en ik had dinsdag gebeld naar myparcel voor een stageplek als frontend developer, de stage bleek vanaf maart/april pas beschikbaar te zijn, is dat nogsteeds zo?
 
 Hallo goedemiddag u spreekt met lemuel magsino. ik had gekeken op indeed.nl en ik heb begrepen dat uw bedrijf opzoek is naar stage medewerkers/stagaires, en ik wilde vragen of dat nog steeds zo is.
 
